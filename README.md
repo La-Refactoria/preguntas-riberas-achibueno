@@ -19,35 +19,46 @@ WhatsApp» las manda a La Refactoría.
   («¿se reserva o se llega directo?»), no da por hecho un dato («¿cuánto se
   abona?») y no enumera lo que debería contener la respuesta.
 
-## Tanda 1 (preparada el 2026-12-04)
+## Tanda 1 (respondida el 2026-12-04)
 
-15 preguntas abiertas:
+15 preguntas sobre cabañas, camping, servicios, precios, temporada y contacto.
+El cliente las respondió todas. Las respuestas están en el inventario del
+repositorio `client-riberas-del-achibueno`, fuente F1
+(`docs/contenido/inventario.md`). Las preguntas quedan en el historial de git
+(commit 8f97150).
 
-1. ¿Cuántas cabañas tienen y para cuántas personas es cada una?
-2. ¿Cómo es cada cabaña? (Descríbanlas una por una.)
-3. ¿Qué incluye la estadía en una cabaña y qué tiene que traer el huésped?
-4. ¿Cómo son los horarios de llegada y salida de las cabañas?
-5. ¿Cómo funciona el camping?
-6. ¿Qué tiene el camping y qué puede usar quien acampa?
-7. ¿Qué otros servicios ofrecen?
-8. ¿Qué reglas tienen para las mascotas?
-9. ¿Qué normas del recinto tiene que conocer el huésped antes de llegar?
-10. ¿Cuáles son los precios de todo lo que ofrecen?
-11. ¿Cómo se reserva y cómo se paga?
-12. ¿En qué fechas del año atienden?
-13. ¿En qué horario responden el WhatsApp?
-14. ¿Cuál es la dirección exacta que quieren mostrar en el sitio y en Google?
-15. ¿Qué está mal o desactualizado en su sitio web actual?
+## Tanda 2 (en el formulario desde el 2026-12-04)
 
-## Tanda 2 (enviar 2 o 3 días después de recibir la tanda 1)
+Son preguntas sobre las reglas del negocio. Cada una explica para qué sirve en
+`docs/contenido/preguntas-tanda-2-2026-12-04.md`, en el repositorio del cliente.
+Las respuestas se guardan en el navegador con una clave nueva, para que no
+aparezcan las de la tanda 1.
 
-También con preguntas abiertas:
+1. ¿Qué pasa si alguien que ya transfirió cancela o quiere cambiar sus fechas?
+2. Después de la transferencia de la primera noche, ¿cómo y cuándo se paga el resto de la estadía?
+3. ¿Con qué medios se puede pagar dentro del recinto?
+4. ¿Cuántas noches se puede reservar una cabaña como mínimo, y cambia según la fecha?
+5. ¿Qué precios rigen en Año Nuevo, Fiestas Patrias, fines de semana largos y temporada alta?
+6. ¿Cómo funcionan las tinajas para quien arrienda una cabaña y para quien acampa?
+7. ¿Cuántas tinajas hay, en qué horario se usan y cómo se pide una?
+8. Si una familia acampa dos noches, ¿cuánto paga en total y a qué hora entra y sale?
+9. ¿Pueden entrar personas solo por el día, o visitas de quienes se alojan? ¿Cómo se les cobra?
+10. ¿Cuántos sitios de camping tienen y para cuántas personas, carpas y vehículos es cada uno?
+11. ¿Qué pasa si un grupo quiere quedarse en una cabaña con más personas que su capacidad? ¿Cómo cuentan a los niños y a los bebés?
+12. ¿Qué pasa si un huésped llega después de que se cierra el portón, o quiere entrar antes o salir después de su horario?
+13. ¿Qué se revisa al entregar y al recibir una cabaña, y qué pasa si algo se rompe o falta?
+14. ¿En qué meses y en qué horario funcionan las piscinas, y quién puede usarlas?
+15. Nos contaron que en temporada baja hacen eventos privados en el recinto: ¿cómo funciona arrendar el recinto para un evento?
 
-- **Opiniones de Google:** qué pasó en la queja de Año Nuevo, en la del roedor,
-  el piso y la ducha, y en la de los gatos, y cómo quieren responderlas.
-- **Reservas:** cuántas noches se pueden reservar y qué pasa cuando alguien
-  cancela.
-- **Ficha y redes:** desde qué año funciona el complejo, qué redes sociales
-  tienen (Google agregó un TikTok, `@riberas.del.achib`) y qué correo quieren
-  mostrar.
-- **Lo que la tanda 1 deje sin responder.**
+## Tanda 3 (después de la tanda 2)
+
+Está en el mismo documento del repositorio del cliente:
+
+- calefacción y estacionamiento de las cabañas;
+- qué se vende en el recinto y qué no se permite en las cabañas;
+- el reglamento interno del camping;
+- boleta o factura;
+- accesibilidad;
+- nombres de las cabañas;
+- año de apertura, TikTok y correo;
+- las tres opiniones de Google por responder.
