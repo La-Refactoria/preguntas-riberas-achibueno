@@ -19,35 +19,49 @@ WhatsApp» las manda a La Refactoría.
   («¿se reserva o se llega directo?»), no da por hecho un dato («¿cuánto se
   abona?») y no enumera lo que debería contener la respuesta.
 
-## Tanda 1 (preparada el 2026-12-04)
+## Tanda 1 (respondida el 2026-12-04)
 
-15 preguntas abiertas:
+15 preguntas sobre cabañas, camping, servicios, precios, temporada y contacto.
+El cliente las respondió todas. Las respuestas están en el inventario del
+repositorio `client-riberas-del-achibueno`, fuente F1
+(`docs/contenido/inventario.md`). Las preguntas quedan en el historial de git
+(commit 8f97150).
 
-1. ¿Cuántas cabañas tienen y para cuántas personas es cada una?
-2. ¿Cómo es cada cabaña? (Descríbanlas una por una.)
-3. ¿Qué incluye la estadía en una cabaña y qué tiene que traer el huésped?
-4. ¿Cómo son los horarios de llegada y salida de las cabañas?
-5. ¿Cómo funciona el camping?
-6. ¿Qué tiene el camping y qué puede usar quien acampa?
-7. ¿Qué otros servicios ofrecen?
-8. ¿Qué reglas tienen para las mascotas?
-9. ¿Qué normas del recinto tiene que conocer el huésped antes de llegar?
-10. ¿Cuáles son los precios de todo lo que ofrecen?
-11. ¿Cómo se reserva y cómo se paga?
-12. ¿En qué fechas del año atienden?
-13. ¿En qué horario responden el WhatsApp?
-14. ¿Cuál es la dirección exacta que quieren mostrar en el sitio y en Google?
-15. ¿Qué está mal o desactualizado en su sitio web actual?
+## Tanda 2 (en el formulario desde el 2026-12-04)
 
-## Tanda 2 (enviar 2 o 3 días después de recibir la tanda 1)
+Son preguntas sobre las reglas del negocio. Cada una explica para qué sirve en
+`docs/contenido/preguntas-tanda-2-2026-12-04.md`, en el repositorio del cliente.
+Las respuestas se guardan en el navegador con una clave nueva, para que no
+aparezcan las de la tanda 1.
 
-También con preguntas abiertas:
+**No vuelve a preguntar lo que respondió la tanda 1**, ni para precisarlo:
+horarios de llegada y salida (cabañas y camping), precios base, cómo se reserva,
+qué tiene cada cabaña y el camping, normas, mascotas, temporada, WhatsApp y
+dirección. Solo pregunta lo que la tanda 1 no tocó. El cruce de cada pregunta
+con la respuesta más cercana está en el documento del repositorio del cliente.
 
-- **Opiniones de Google:** qué pasó en la queja de Año Nuevo, en la del roedor,
-  el piso y la ducha, y en la de los gatos, y cómo quieren responderlas.
-- **Reservas:** cuántas noches se pueden reservar y qué pasa cuando alguien
-  cancela.
-- **Ficha y redes:** desde qué año funciona el complejo, qué redes sociales
-  tienen (Google agregó un TikTok, `@riberas.del.achib`) y qué correo quieren
-  mostrar.
-- **Lo que la tanda 1 deje sin responder.**
+1. ¿Qué pasa si alguien que ya transfirió cancela o quiere cambiar sus fechas?
+2. ¿Cuándo se paga el resto de la estadía?
+3. ¿Cuántas noches se puede reservar una cabaña como mínimo, y cambia según la fecha?
+4. ¿Los precios cambian en Año Nuevo, Fiestas Patrias, fines de semana largos o temporada alta?
+5. ¿Cómo funcionan las tinajas para quien arrienda una cabaña y para quien acampa? ¿Cuántas hay y en qué horario se usan?
+6. ¿En qué meses y en qué horario funcionan las piscinas?
+7. ¿Cuántos sitios de camping hay y cuál es el mínimo de personas de cada uno?
+8. Nos contaron que el camping tiene un reglamento interno. ¿Nos lo pueden enviar?
+9. ¿Qué pasa cuando alguien que se aloja recibe visitas que no se quedan?
+10. ¿Qué pasa si un grupo quiere quedarse en una cabaña con más personas que su capacidad? En las cabañas, ¿cómo cuentan a los niños y a los bebés?
+11. ¿Qué se revisa al entregar y al recibir una cabaña, y qué pasa si algo se rompe o falta?
+12. ¿Las cabañas tienen calefacción? Si tienen, ¿quién pone el combustible?
+13. ¿Dónde estaciona quien arrienda una cabaña?
+14. ¿Entregan boleta o factura?
+15. Nos contaron que en temporada baja hacen eventos privados en el recinto. ¿Cómo funciona arrendar el recinto para un evento?
+
+## Tanda 3 (después de la tanda 2)
+
+Está en el mismo documento del repositorio del cliente:
+
+- qué se vende dentro del recinto, si no aparece en las respuestas de la tanda 2;
+- accesibilidad;
+- nombres de las cabañas;
+- año de apertura, TikTok y correo;
+- las tres opiniones de Google por responder.
