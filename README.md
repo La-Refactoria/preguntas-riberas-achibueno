@@ -34,23 +34,24 @@ Son preguntas sobre las reglas del negocio. Cada una explica para qué sirve en
 Las respuestas se guardan en el navegador con una clave nueva, para que no
 aparezcan las de la tanda 1.
 
-**No repite la tanda 1.** Si una pregunta vuelve sobre un tema que el cliente
-ya contestó (pagos, precios, tinajas, camping, horarios, piscinas), parte por
-lo que dijo y pide solo lo que faltó.
+**No vuelve a preguntar lo que respondió la tanda 1**, ni para precisarlo:
+horarios de llegada y salida (cabañas y camping), precios base, cómo se reserva,
+qué tiene cada cabaña y el camping, normas, mascotas, temporada, WhatsApp y
+dirección. Solo pregunta lo que la tanda 1 no tocó.
 
 1. ¿Qué pasa si alguien que ya transfirió cancela o quiere cambiar sus fechas?
-2. Nos contaron que se reserva con la transferencia de una noche. ¿Cómo se paga el resto de la estadía y lo que se consume en el recinto?
+2. ¿Cuándo se paga el resto de la estadía?
 3. ¿Cuántas noches se puede reservar una cabaña como mínimo, y cambia según la fecha?
-4. Ya nos dieron los precios. ¿Qué precios rigen en Año Nuevo, Fiestas Patrias, fines de semana largos y temporada alta?
-5. Ya nos dieron el valor de las tinajas. ¿Cómo funcionan para quien arrienda una cabaña y para quien acampa, cuántas hay y en qué horario se usan?
-6. Nos contaron que las cabañas incluyen las piscinas. ¿En qué meses y en qué horario funcionan, y quién más puede usarlas?
-7. El camping se cobra por día, de 9:00 a 21:00. ¿Cómo se cobra a quien se queda a dormir una o más noches?
-8. Nos contaron que cada sitio de camping es para un mínimo de personas. ¿Cuántos sitios hay y cuántas personas, carpas y vehículos caben en cada uno?
+4. ¿Los precios cambian en Año Nuevo, Fiestas Patrias, fines de semana largos o temporada alta?
+5. ¿Cómo funcionan las tinajas para quien arrienda una cabaña y para quien acampa? ¿Cuántas hay y en qué horario se usan?
+6. ¿En qué meses y en qué horario funcionan las piscinas, y quién puede usarlas?
+7. ¿Cuántos sitios de camping hay y cuál es el mínimo de personas de cada uno?
+8. Nos contaron que el camping tiene un reglamento interno. ¿Nos lo pueden enviar?
 9. ¿Pueden entrar personas solo por el día, o visitas de quienes se alojan? ¿Cómo se les cobra?
 10. ¿Qué pasa si un grupo quiere quedarse en una cabaña con más personas que su capacidad? ¿Cómo cuentan a los niños y a los bebés?
-11. Ya nos dieron los horarios y el cierre del portón. ¿Qué pasa si un huésped llega con el portón cerrado, o necesita entrar antes o salir después de su horario?
-12. ¿Qué se revisa al entregar y al recibir una cabaña, y qué pasa si algo se rompe o falta?
-13. En la descripción de las cabañas no aparece la calefacción. ¿Cómo se calefaccionan y quién pone el combustible?
+11. ¿Qué se revisa al entregar y al recibir una cabaña, y qué pasa si algo se rompe o falta?
+12. ¿Las cabañas tienen calefacción? Si tienen, ¿quién pone el combustible?
+13. ¿Dónde estaciona quien arrienda una cabaña?
 14. ¿Qué se vende dentro del recinto?
 15. Nos contaron que en temporada baja hacen eventos privados en el recinto. ¿Cómo funciona arrendar el recinto para un evento?
 
@@ -58,9 +59,7 @@ lo que dijo y pide solo lo que faltó.
 
 Está en el mismo documento del repositorio del cliente:
 
-- estacionamiento de las cabañas;
 - qué no se permite dentro de las cabañas;
-- el reglamento interno del camping;
 - boleta o factura;
 - accesibilidad;
 - nombres de las cabañas;
